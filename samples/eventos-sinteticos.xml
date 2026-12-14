@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Events>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T02:10:00.000Z" /><EventRecordID>1001</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">administrador</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC000006A</Data>
+      <Data Name="LogonType">10</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">KALI</Data>
+      <Data Name="IpAddress">203.0.113.50</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T02:10:35.000Z" /><EventRecordID>1002</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">administrador</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC000006A</Data>
+      <Data Name="LogonType">10</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">KALI</Data>
+      <Data Name="IpAddress">203.0.113.50</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T02:11:10.000Z" /><EventRecordID>1003</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">administrador</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC000006A</Data>
+      <Data Name="LogonType">10</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">KALI</Data>
+      <Data Name="IpAddress">203.0.113.50</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T02:11:45.000Z" /><EventRecordID>1004</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">administrador</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC000006A</Data>
+      <Data Name="LogonType">10</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">KALI</Data>
+      <Data Name="IpAddress">203.0.113.50</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T02:12:20.000Z" /><EventRecordID>1005</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">administrador</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC000006A</Data>
+      <Data Name="LogonType">10</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">KALI</Data>
+      <Data Name="IpAddress">203.0.113.50</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T02:12:55.000Z" /><EventRecordID>1006</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">administrador</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC000006A</Data>
+      <Data Name="LogonType">10</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">KALI</Data>
+      <Data Name="IpAddress">203.0.113.50</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T02:13:30.000Z" /><EventRecordID>1007</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">administrador</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC000006A</Data>
+      <Data Name="LogonType">10</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">KALI</Data>
+      <Data Name="IpAddress">203.0.113.50</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T02:30:00.000Z" /><EventRecordID>1008</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">joao</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC0000064</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">-</Data>
+      <Data Name="IpAddress">198.51.100.23</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T02:30:30.000Z" /><EventRecordID>1009</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">maria</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC000006A</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">-</Data>
+      <Data Name="IpAddress">198.51.100.23</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T02:31:00.000Z" /><EventRecordID>1010</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">financeiro</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC0000064</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">-</Data>
+      <Data Name="IpAddress">198.51.100.23</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T02:31:30.000Z" /><EventRecordID>1011</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">suporte</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC000006A</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">-</Data>
+      <Data Name="IpAddress">198.51.100.23</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T02:32:00.000Z" /><EventRecordID>1012</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">backup</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC0000064</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">-</Data>
+      <Data Name="IpAddress">198.51.100.23</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T02:32:30.000Z" /><EventRecordID>1013</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">rh</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC000006A</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">-</Data>
+      <Data Name="IpAddress">198.51.100.23</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T08:10:00.000Z" /><EventRecordID>1014</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">ana</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC000006A</Data>
+      <Data Name="LogonType">2</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">PC-LAB01</Data>
+      <Data Name="IpAddress">127.0.0.1</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T08:11:00.000Z" /><EventRecordID>1015</EventRecordID></System>
+    <EventData>
+      <Data Name="TargetUserName">ana</Data>
+      <Data Name="TargetDomainName">LAB</Data>
+      <Data Name="Status">0xC000006D</Data>
+      <Data Name="SubStatus">0xC000006A</Data>
+      <Data Name="LogonType">2</Data>
+      <Data Name="LogonProcessName">NtLmSsp</Data>
+      <Data Name="AuthenticationPackageName">NTLM</Data>
+      <Data Name="WorkstationName">PC-LAB01</Data>
+      <Data Name="IpAddress">127.0.0.1</Data>
+      <Data Name="IpPort">0</Data>
+    </EventData>
+  </Event>
+</Events>

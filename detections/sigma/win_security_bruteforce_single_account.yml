@@ -1,0 +1,26 @@
+title: Windows Brute Force Against a Single Account
+id: 1d335047-b970-4101-bf42-41205de3b419
+status: experimental
+description: |
+  Five or more failed logons (4625) against the same account from the same
+  source within 10 minutes. Same logic and default thresholds as
+  analisar_logins.py (--limite 5 --janela 10).
+author: João Pedro Bergamim (Berganty-Sec)
+date: 2026-12-14
+tags:
+  - attack.credential-access
+  - attack.t1110.001
+correlation:
+  type: event_count
+  rules:
+    - win_security_failed_logon
+  group-by:
+    - IpAddress
+    - TargetUserName
+  timespan: 10m
+  condition:
+    gte: 5
+falsepositives:
+  - A user repeatedly mistyping the password
+  - A service or mapped drive retrying with an old password
+level: medium
