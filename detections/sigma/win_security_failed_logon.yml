@@ -1,0 +1,25 @@
+title: Windows Failed Logon
+id: b39d4c7c-a66b-4c57-84d9-fab2790a5b19
+name: win_security_failed_logon
+status: experimental
+description: |
+  Base rule: Windows Security event 4625 (failed logon). Used by the correlation
+  rules in this folder; on its own it is too noisy to alert on.
+references:
+  - https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4625
+author: João Pedro Bergamim (Berganty-Sec)
+date: 2026-12-14
+tags:
+  - attack.credential-access
+  - attack.t1110
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4625
+  condition: selection
+falsepositives:
+  - Users mistyping their password
+  - Services or scheduled tasks with outdated credentials
+level: informational

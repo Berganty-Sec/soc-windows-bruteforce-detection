@@ -1,0 +1,248 @@
+RELATÓRIO DE FALHAS DE AUTENTICAÇÃO DO WINDOWS
+Gerado em: 2026-12-14 07:01:22 -03
+Origem analisada: samples/eventos-sinteticos.xml
+Tentativas de autenticação malsucedidas: 15
+Parâmetros: 5 falhas por conta; 5 contas distintas; janela de 10 minutos.
+
+RESUMO DOS ALERTAS
+1. Força bruta contra uma conta
+   Origem: 203.0.113.50
+   Conta(s): administrador
+   Tentativas no intervalo: 5
+   Período: 2026-01-14 23:10:00 -03 a 2026-01-14 23:12:20 -03
+2. Possível password spraying
+   Origem: 198.51.100.23
+   Conta(s): backup, financeiro, joao, maria, suporte
+   Tentativas no intervalo: 5
+   Período: 2026-01-14 23:30:00 -03 a 2026-01-14 23:32:00 -03
+
+DETALHES DE CADA FALHA
+
+1. Falha de logon em 2026-01-14 23:10:00 -03 (evento 4625, registro 1001)
+   Usuário tentado: LAB\administrador
+   Tipo de logon: 10 — RemoteInteractive
+   Caminho classificado: Remoto (Área de Trabalho Remota/RDP)
+   Origem: IP 203.0.113.50, porta 0, estação KALI
+   Tipo de falha: A senha informada está incorreta.
+   Status/SubStatus: 0xC000006D / 0xC000006A
+   Motivo informado pelo Windows: A senha informada está incorreta.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+2. Falha de logon em 2026-01-14 23:10:35 -03 (evento 4625, registro 1002)
+   Usuário tentado: LAB\administrador
+   Tipo de logon: 10 — RemoteInteractive
+   Caminho classificado: Remoto (Área de Trabalho Remota/RDP)
+   Origem: IP 203.0.113.50, porta 0, estação KALI
+   Tipo de falha: A senha informada está incorreta.
+   Status/SubStatus: 0xC000006D / 0xC000006A
+   Motivo informado pelo Windows: A senha informada está incorreta.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+3. Falha de logon em 2026-01-14 23:11:10 -03 (evento 4625, registro 1003)
+   Usuário tentado: LAB\administrador
+   Tipo de logon: 10 — RemoteInteractive
+   Caminho classificado: Remoto (Área de Trabalho Remota/RDP)
+   Origem: IP 203.0.113.50, porta 0, estação KALI
+   Tipo de falha: A senha informada está incorreta.
+   Status/SubStatus: 0xC000006D / 0xC000006A
+   Motivo informado pelo Windows: A senha informada está incorreta.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+4. Falha de logon em 2026-01-14 23:11:45 -03 (evento 4625, registro 1004)
+   Usuário tentado: LAB\administrador
+   Tipo de logon: 10 — RemoteInteractive
+   Caminho classificado: Remoto (Área de Trabalho Remota/RDP)
+   Origem: IP 203.0.113.50, porta 0, estação KALI
+   Tipo de falha: A senha informada está incorreta.
+   Status/SubStatus: 0xC000006D / 0xC000006A
+   Motivo informado pelo Windows: A senha informada está incorreta.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+5. Falha de logon em 2026-01-14 23:12:20 -03 (evento 4625, registro 1005)
+   Usuário tentado: LAB\administrador
+   Tipo de logon: 10 — RemoteInteractive
+   Caminho classificado: Remoto (Área de Trabalho Remota/RDP)
+   Origem: IP 203.0.113.50, porta 0, estação KALI
+   Tipo de falha: A senha informada está incorreta.
+   Status/SubStatus: 0xC000006D / 0xC000006A
+   Motivo informado pelo Windows: A senha informada está incorreta.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+6. Falha de logon em 2026-01-14 23:12:55 -03 (evento 4625, registro 1006)
+   Usuário tentado: LAB\administrador
+   Tipo de logon: 10 — RemoteInteractive
+   Caminho classificado: Remoto (Área de Trabalho Remota/RDP)
+   Origem: IP 203.0.113.50, porta 0, estação KALI
+   Tipo de falha: A senha informada está incorreta.
+   Status/SubStatus: 0xC000006D / 0xC000006A
+   Motivo informado pelo Windows: A senha informada está incorreta.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+7. Falha de logon em 2026-01-14 23:13:30 -03 (evento 4625, registro 1007)
+   Usuário tentado: LAB\administrador
+   Tipo de logon: 10 — RemoteInteractive
+   Caminho classificado: Remoto (Área de Trabalho Remota/RDP)
+   Origem: IP 203.0.113.50, porta 0, estação KALI
+   Tipo de falha: A senha informada está incorreta.
+   Status/SubStatus: 0xC000006D / 0xC000006A
+   Motivo informado pelo Windows: A senha informada está incorreta.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+8. Falha de logon em 2026-01-14 23:30:00 -03 (evento 4625, registro 1008)
+   Usuário tentado: LAB\joao
+   Tipo de logon: 3 — Network
+   Caminho classificado: Via rede
+   Origem: IP 198.51.100.23, porta 0
+   Tipo de falha: A conta de usuário não existe.
+   Status/SubStatus: 0xC000006D / 0xC0000064
+   Motivo informado pelo Windows: A conta de usuário não existe.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+9. Falha de logon em 2026-01-14 23:30:30 -03 (evento 4625, registro 1009)
+   Usuário tentado: LAB\maria
+   Tipo de logon: 3 — Network
+   Caminho classificado: Via rede
+   Origem: IP 198.51.100.23, porta 0
+   Tipo de falha: A senha informada está incorreta.
+   Status/SubStatus: 0xC000006D / 0xC000006A
+   Motivo informado pelo Windows: A senha informada está incorreta.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+10. Falha de logon em 2026-01-14 23:31:00 -03 (evento 4625, registro 1010)
+   Usuário tentado: LAB\financeiro
+   Tipo de logon: 3 — Network
+   Caminho classificado: Via rede
+   Origem: IP 198.51.100.23, porta 0
+   Tipo de falha: A conta de usuário não existe.
+   Status/SubStatus: 0xC000006D / 0xC0000064
+   Motivo informado pelo Windows: A conta de usuário não existe.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+11. Falha de logon em 2026-01-14 23:31:30 -03 (evento 4625, registro 1011)
+   Usuário tentado: LAB\suporte
+   Tipo de logon: 3 — Network
+   Caminho classificado: Via rede
+   Origem: IP 198.51.100.23, porta 0
+   Tipo de falha: A senha informada está incorreta.
+   Status/SubStatus: 0xC000006D / 0xC000006A
+   Motivo informado pelo Windows: A senha informada está incorreta.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+12. Falha de logon em 2026-01-14 23:32:00 -03 (evento 4625, registro 1012)
+   Usuário tentado: LAB\backup
+   Tipo de logon: 3 — Network
+   Caminho classificado: Via rede
+   Origem: IP 198.51.100.23, porta 0
+   Tipo de falha: A conta de usuário não existe.
+   Status/SubStatus: 0xC000006D / 0xC0000064
+   Motivo informado pelo Windows: A conta de usuário não existe.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+13. Falha de logon em 2026-01-14 23:32:30 -03 (evento 4625, registro 1013)
+   Usuário tentado: LAB\rh
+   Tipo de logon: 3 — Network
+   Caminho classificado: Via rede
+   Origem: IP 198.51.100.23, porta 0
+   Tipo de falha: A senha informada está incorreta.
+   Status/SubStatus: 0xC000006D / 0xC000006A
+   Motivo informado pelo Windows: A senha informada está incorreta.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+14. Falha de logon em 2026-01-15 05:10:00 -03 (evento 4625, registro 1014)
+   Usuário tentado: LAB\ana
+   Tipo de logon: 2 — Interactive
+   Caminho classificado: Local (console/teclado)
+   Origem: IP 127.0.0.1, porta 0, estação PC-LAB01
+   Tipo de falha: A senha informada está incorreta.
+   Status/SubStatus: 0xC000006D / 0xC000006A
+   Motivo informado pelo Windows: A senha informada está incorreta.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+15. Falha de logon em 2026-01-15 05:11:00 -03 (evento 4625, registro 1015)
+   Usuário tentado: LAB\ana
+   Tipo de logon: 2 — Interactive
+   Caminho classificado: Local (console/teclado)
+   Origem: IP 127.0.0.1, porta 0, estação PC-LAB01
+   Tipo de falha: A senha informada está incorreta.
+   Status/SubStatus: 0xC000006D / 0xC000006A
+   Motivo informado pelo Windows: A senha informada está incorreta.
+   Pacote de autenticação: NTLM
+   Processo de logon: NtLmSsp
+   Processo relacionado: -
+   Conta que solicitou o logon: -\-
+   IDs de logon (solicitante/alvo): - / -
+   Serviços transmitidos: -; tamanho da chave: -
+
+COMO LER A CLASSIFICAÇÃO
+No evento 4625, a classificação local/rede é inferida do campo LogonType: 2 normalmente indica tentativa no console; 3 indica autenticação via rede; 10 indica sessão remota/RDP. Kerberos (4771) e validações NTLM (4776/4777) são classificados como autenticação via rede; confira também o IP e a estação de origem.
+Os alertas indicam padrões compatíveis com força bruta ou password spraying; falhas legítimas e serviços mal configurados também podem gerar padrões semelhantes.

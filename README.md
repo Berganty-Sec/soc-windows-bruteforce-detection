@@ -35,7 +35,7 @@ Clone the repository and open a terminal in the project directory:
 
 ```powershell
 git clone https://github.com/Berganty-Sec/soc-windows-bruteforce-detection.git
-cd windows-event-logs
+cd soc-windows-bruteforce-detection
 ```
 
 The analyzer uses only the Python standard library and Windows' built-in event log utility.
@@ -107,6 +107,52 @@ The report starts with the scan source, time range, number of failures, and any 
 
 For event 4625, logon type **2** typically means an interactive local sign-in, **3** means network authentication, and **10** means a remote interactive sign-in such as RDP. Kerberos and NTLM failure events are classified as network authentication. Some Windows events omit the attempted username or source details; the report marks these fields as not provided by Windows instead of guessing.
 
+## MITRE ATT&CK mapping
+
+| Alert | Technique | Tactic |
+|---|---|---|
+| Brute force against one account | [T1110.001 — Password Guessing](https://attack.mitre.org/techniques/T1110/001/) | Credential Access |
+| Possible password spraying | [T1110.003 — Password Spraying](https://attack.mitre.org/techniques/T1110/003/) | Credential Access |
+
+## Sigma rules
+
+The same detection logic is available as [Sigma](https://sigmahq.io/) rules in
+[`detections/sigma/`](detections/sigma/), so it can be converted to a SIEM query
+(Splunk, Elastic, Microsoft Sentinel and others):
+
+- `win_security_failed_logon.yml` — base rule for event 4625.
+- `win_security_bruteforce_single_account.yml` — correlation: ≥ 5 failures for the same account and source in 10 minutes.
+- `win_security_password_spraying.yml` — correlation: ≥ 5 distinct accounts from the same source in 10 minutes.
+
+The rules were validated with pySigma. Example conversion to Splunk:
+
+```bash
+pip install sigma-cli
+sigma plugin install splunk
+sigma convert -t splunk -p splunk_windows detections/sigma/
+```
+
+```text
+source="WinEventLog:Security" EventCode=4625
+| bin _time span=10m
+| stats count as event_count by _time IpAddress TargetUserName
+| search event_count >= 5
+```
+
+## Example with synthetic data
+
+[`samples/eventos-sinteticos.xml`](samples/eventos-sinteticos.xml) contains
+**synthetic** events (documentation IP ranges, fictitious accounts) with three
+scenarios: an RDP brute force against `administrador`, password spraying against
+six accounts from another IP, and two isolated local typos. Running:
+
+```bash
+python analisar_logins.py samples/eventos-sinteticos.xml
+```
+
+produces [`samples/relatorio-exemplo.txt`](samples/relatorio-exemplo.txt): both
+attacks raise alerts and the isolated typos do not.
+
 ## Important notes
 
 - Alerts identify patterns that may be suspicious; they do not prove that an attack occurred. Repeated mistakes, services, or configuration problems can produce similar patterns.
@@ -122,4 +168,4 @@ python -m unittest discover -v
 
 ## Lab screenshots
 
-The repository also preserves screenshots from the original SOC lab in [`screnshots/`](screnshots/).
+The repository also preserves screenshots from the original SOC lab in [`screenshots/`](screenshots/).

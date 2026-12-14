@@ -13,3 +13,7 @@ __pycache__/
 venv/
 env/
 .pytest_cache/
+
+# Synthetic sample data only (documentation IP ranges, fictitious accounts).
+!samples/*.xml
+!samples/relatorio-exemplo.txt
